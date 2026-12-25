@@ -13,6 +13,7 @@ import {
   GraduationCap,
   Users,
   Globe,
+  Bookmark,
   Moon,
   Sun,
   Download,
@@ -281,7 +282,13 @@ function App() {
         {/* Navbar */}
         <header className="navbar">
           <a href="/" className="brand">
-            <img className="brand-logo" src="/logo.png" alt="Web Station" />
+            <div className="brand-icon">
+              <Bookmark size={23} />
+            </div>
+            <div>
+              <h1>Web Station</h1>
+              <p>Your personal web space</p>
+            </div>
           </a>
 
           <div className="nav-actions">
