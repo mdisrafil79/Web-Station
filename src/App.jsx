@@ -8,6 +8,8 @@ import {
   X,
   LayoutGrid,
   BriefcaseBusiness,
+  Building2,
+  Compass,
   Bot,
   BookOpen,
   GraduationCap,
@@ -32,6 +34,9 @@ const categories = [
   { name: "Course", icon: BookOpen },
   { name: "Education", icon: GraduationCap },
   { name: "Social", icon: Users },
+  { name: "Business", icon: Building2 },
+  { name: "Job", icon: BriefcaseBusiness },
+  { name: "Explore", icon: Compass },
 ];
 
 const initialWebsites = [];
@@ -188,9 +193,16 @@ function App() {
               typeof website.name === "string" &&
               typeof website.url === "string" &&
               typeof website.description === "string" &&
-              ["Work", "AI", "Course", "Education", "Social"].includes(
-                website.category,
-              ),
+              [
+                "Work",
+                "AI",
+                "Course",
+                "Education",
+                "Social",
+                "Business",
+                "Job",
+                "Explore",
+              ].includes(website.category),
           )
         ) {
           throw new Error("Invalid backup structure");
